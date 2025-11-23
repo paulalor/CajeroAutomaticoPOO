@@ -1,0 +1,8 @@
+# Carpetas y archivos generados automáticamente
+.vs/
+bin/
+obj/
+
+# Archivos temporales de Visual Studio
+*.vsidx
+*.wsidcx
